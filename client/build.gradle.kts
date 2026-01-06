@@ -10,6 +10,7 @@ application {
 
 repositories {
   mavenCentral()
+  maven("https://cache-redirector.jetbrains.com/repo1.maven.org/maven2")
 }
 
 dependencies {
